@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">TWSE</string>
+    <string name="test">test</string>
+    <string name="valuation">Valuation</string>
+    <string name="dailyAvg">Daily Avg</string>
+    <string name="info">Info</string>
+    <string name="PE">PE</string>
+    <string name="PB">PB</string>
+    <string name="dividendYield">"DividendYield</string>
+    <string name="closingPrice">ClosingPrice</string>
+    <string name="monthlyAveragePrice">MonthlyAveragePrice</string>
+    <string name="tradeVolume">TradeVolume</string>
+    <string name="tradeValue">TradeValue</string>
+    <string name="openingPrice">OpeningPrice</string>
+    <string name="highestPrice">HighestPrice</string>
+    <string name="lowestPrice">LowestPrice</string>
+    <string name="change">Change</string>
+    <string name="transaction">Transaction</string>
+    <string name="ascending">ASCENDING</string>
+    <string name="descending">DESCENDING</string>
+
+    <string name="error">Error</string>
+    <string name="unknownError">Unknown Error</string>
+    <string name="noData">No Data</string>
+</resources>

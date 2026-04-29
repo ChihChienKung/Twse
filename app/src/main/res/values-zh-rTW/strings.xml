@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">台灣證交所</string>
+    <string name="test">測試</string>
+    <string name="valuation">資訊</string>
+    <string name="dailyAvg">均價</string>
+    <string name="info">行情</string>
+    <string name="PB">淨值比</string>
+    <string name="dividendYield">殖利率</string>
+    <string name="monthlyAveragePrice">月平均價</string>
+    <string name="transaction">成交數</string>
+    <string name="descending">降序</string>
+    <string name="error">錯誤</string>
+    <string name="PE">本益比</string>
+
+    <string name="unknownError">未知的錯誤</string>
+    <string name="closingPrice">收盤價</string>
+    <string name="tradeVolume">成交股數</string>
+    <string name="tradeValue">成交金額</string>
+    <string name="openingPrice">開盤價</string>
+    <string name="highestPrice">最高價</string>
+    <string name="lowestPrice">最低價</string>
+    <string name="change">漲跌價差</string>
+    <string name="noData">沒有資料</string>
+    <string name="ascending">升序</string>
+</resources>
